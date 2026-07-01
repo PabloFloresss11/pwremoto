@@ -6,20 +6,21 @@
     <title>PE4R Fumes - Tipos de Perfumes</title>
 
     <style>
+
         *{
             margin:0;
             padding:0;
             box-sizing:border-box;
-            font-family: Arial, Helvetica, sans-serif;
+            font-family:Arial, Helvetica, sans-serif;
         }
 
         body{
-            background-image: url("paisaje.jpg");
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            color:#fff;
+            background-image:url("paisaje.jpg");
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+            background-attachment:fixed;
+            color:white;
         }
 
         body::before{
@@ -29,7 +30,7 @@
             left:0;
             width:100%;
             height:100%;
-            background:rgba(0,0,0,0.5);
+            background:rgba(0,0,0,.5);
             z-index:-1;
         }
 
@@ -56,17 +57,18 @@
         }
 
         .tarjeta{
-            background:rgba(255,255,255,0.1);
-            border:1px solid rgba(255,255,255,0.2);
+            background:rgba(255,255,255,.1);
+            border:1px solid rgba(255,255,255,.2);
             border-radius:10px;
             padding:20px;
-            backdrop-filter: blur(6px);
-            transition:0.3s;
+            backdrop-filter:blur(6px);
+            transition:.3s;
+            text-align:center;
         }
 
         .tarjeta:hover{
             transform:translateY(-5px);
-            background:rgba(255,255,255,0.2);
+            background:rgba(255,255,255,.2);
         }
 
         h2{
@@ -74,12 +76,27 @@
             margin-bottom:10px;
         }
 
+        .imagen-perfume{
+            width:100%;
+            height:220px;
+            object-fit:contain;
+            background:white;
+            padding:10px;
+            border-radius:10px;
+            margin-bottom:15px;
+            transition:.3s;
+        }
+
+        .imagen-perfume:hover{
+            transform:scale(1.05);
+        }
+
         .recomendado{
             margin-top:10px;
-            padding:8px;
-            background:rgba(255,215,150,0.2);
+            padding:10px;
+            background:rgba(255,215,150,.2);
             border-left:4px solid #ffd9b3;
-            font-size:14px;
+            text-align:left;
         }
 
         footer{
@@ -87,66 +104,117 @@
             padding:20px;
             margin-top:40px;
         }
+
     </style>
+
 </head>
 
 <body>
 
 <header>
+
     <h1>PE4R Fumes</h1>
     <p>Tipos de perfumes que existen</p>
+
 </header>
 
 <section class="contenedor">
 
-    <div class="tarjetas">
+<div class="tarjetas">
 
-        <div class="tarjeta">
-            <h2>Parfum</h2>
-            <p>Mayor concentración de esencia (20% a 40%). Dura hasta 12 horas.</p>
-            <div class="recomendado">
-                ⭐ Recomendado: <b>Maison Francis Kurkdjian Baccarat Rouge 540 Extrait</b>
-            </div>
-        </div>
+    <!-- Parfum -->
 
-        <div class="tarjeta">
-            <h2>Eau de Parfum</h2>
-            <p>Concentración media-alta (15% a 20%). Muy popular y duradero.</p>
-            <div class="recomendado">
-                ⭐ Recomendado: <b>Dior Sauvage EDP</b>
-            </div>
-        </div>
+    <div class="tarjeta">
 
-        <div class="tarjeta">
-            <h2>Eau de Toilette</h2>
-            <p>Ligero y fresco (5% a 15%). Ideal para uso diario.</p>
-            <div class="recomendado">
-                ⭐ Recomendado: <b>Acqua di Gio Pour Homme</b>
-            </div>
-        </div>
+        <img src="Francis.png" alt="Baccarat Rouge 540" class="imagen-perfume">
 
-        <div class="tarjeta">
-            <h2>Eau de Cologne</h2>
-            <p>Suave y refrescante (2% a 5%). Perfecto para calor.</p>
-            <div class="recomendado">
-                ⭐ Recomendado: <b>4711 Original Eau de Cologne</b>
-            </div>
-        </div>
+        <h2>Parfum</h2>
 
-        <div class="tarjeta">
-            <h2>Eau Fraîche</h2>
-            <p>Muy ligero (1% a 3%). Aroma suave y corto.</p>
-            <div class="recomendado">
-                ⭐ Recomendado: <b>Versace Man Eau Fraîche</b>
-            </div>
+        <p>Mayor concentración de esencia (20% a 40%). Dura hasta 12 horas.</p>
+
+        <div class="recomendado">
+            ⭐ <b>Recomendado:</b><br>
+            Maison Francis Kurkdjian Baccarat Rouge 540 Extrait
         </div>
 
     </div>
 
+    <!-- Eau de Parfum -->
+
+    <div class="tarjeta">
+
+        <img src="Dior.png" alt="Dior Sauvage" class="imagen-perfume">
+
+        <h2>Eau de Parfum</h2>
+
+        <p>Concentración media-alta (15% a 20%). Muy popular y duradero.</p>
+
+        <div class="recomendado">
+            ⭐ <b>Recomendado:</b><br>
+            Dior Sauvage EDP
+        </div>
+
+    </div>
+
+    <!-- Eau de Toilette -->
+
+    <div class="tarjeta">
+
+        <img src="acqua.png" alt="Acqua di Gio" class="imagen-perfume">
+
+        <h2>Eau de Toilette</h2>
+
+        <p>Ligero y fresco (5% a 15%). Ideal para uso diario.</p>
+
+        <div class="recomendado">
+            ⭐ <b>Recomendado:</b><br>
+            Acqua di Gio Pour Homme
+        </div>
+
+    </div>
+
+    <!-- Eau de Cologne -->
+
+    <div class="tarjeta">
+
+        <img src="eau.png" alt="4711 Original Eau de Cologne" class="imagen-perfume">
+
+        <h2>Eau de Cologne</h2>
+
+        <p>Suave y refrescante (2% a 5%). Perfecto para calor.</p>
+
+        <div class="recomendado">
+            ⭐ <b>Recomendado:</b><br>
+            4711 Original Eau de Cologne
+        </div>
+
+    </div>
+
+    <!-- Eau Fraîche -->
+
+    <div class="tarjeta">
+
+        <img src="Man.png" alt="Versace Man Eau Fraîche" class="imagen-perfume">
+
+        <h2>Eau Fraîche</h2>
+
+        <p>Muy ligero (1% a 3%). Aroma suave y corto.</p>
+
+        <div class="recomendado">
+            ⭐ <b>Recomendado:</b><br>
+            Versace Man Eau Fraîche
+        </div>
+
+    </div>
+
+</div>
+
 </section>
 
 <footer>
+
     <p>&copy; 2026 PE4R Fumes</p>
+
 </footer>
 
 </body>
